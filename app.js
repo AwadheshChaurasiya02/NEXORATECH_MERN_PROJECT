@@ -100,6 +100,11 @@ app.use((req,res,next) =>{
 });
 
 
+app.get("/",(req,res) => {
+    res.redirect("/listings");
+})
+
+
 /////  cart count middleware  /////
 app.use(cartCount);
 
