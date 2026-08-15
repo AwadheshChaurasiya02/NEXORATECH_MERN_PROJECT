@@ -15,7 +15,8 @@
     margin-top: -4.8rem;
     margin-left: -3rem;
     width:20rem;
-    height:auto
+    height:auto;
+    z-index: -20;
 }
 
 .footer-text{
