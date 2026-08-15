@@ -1,0 +1,41 @@
+.review-card{
+    padding:1.5rem 1.5rem 1.5rem 1.5rem;
+}
+
+.rating{
+    display:flex;
+    flex-direction: column;
+}
+
+.comment{
+    display:flex;
+    flex-direction: column;
+}
+
+#comment{
+    height:10rem;
+    padding:1rem;
+    outline: none;
+    border-radius: 0.8rem;
+    -webkit-border-radius: 0.8rem;
+    -moz-border-radius: 0.8rem;
+    -ms-border-radius: 0.8rem;
+    -o-border-radius: 0.8rem;
+}
+
+
+.review-outer{
+    padding:0 1rem 1rem 1rem;
+}
+
+.review-card{
+    margin-top: 1rem;
+}
+
+.static-rating{
+    margin:0;
+}
+
+.static-comment{
+    margin:0;
+}

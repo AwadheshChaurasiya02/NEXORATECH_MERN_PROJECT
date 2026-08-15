@@ -1,0 +1,98 @@
+.footer{
+    background-color:  #EEF0F5;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    font-size: 0.96rem;
+}
+
+.upper-footer{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+
+.figure img{
+    margin-top: -4.8rem;
+    margin-left: -3rem;
+    width:20rem;
+    height:auto
+}
+
+.footer-text{
+    margin-top: -5rem;
+    margin-bottom: 0.8rem;
+}
+
+.footer-icons i{
+    font-size: 1.2rem;
+    margin-right: 0.8rem;
+}
+
+
+.second{
+   margin-left: 7rem;
+}
+
+.second h7{
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.second h8{
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+.third{
+    margin-left: 6rem;
+}
+
+
+.fourth{
+    margin-left: 6rem;
+}
+
+.fifth{
+    margin-left: 6rem;
+}
+
+.third h7{
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.third h8{
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+.fourth h7{
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.fourth h8{
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+.fifth h7{
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.fifth h8{
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+.upper-footer h7{
+    color:#0d6efd;
+    font-weight: 600;
+}
+
+.lower-footer{
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+}

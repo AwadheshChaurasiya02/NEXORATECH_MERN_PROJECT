@@ -1,0 +1,104 @@
+<% layout("layouts/boilerplate") -%>
+
+<div class="container mt-3">
+
+    <h2 class="mb-4">
+        Order Details
+    </h2>
+
+    <div class="card mb-3">
+
+        <div class="card-body">
+
+            <h5>
+                Order ID:
+                <%= order._id %>
+            </h5>
+
+            <p>
+                Status:
+                <strong>
+                    <%= order.status %>
+                </strong>
+            </p>
+
+            <p>
+                Order Date:
+                <%= order.createdAt.toLocaleDateString() %>
+            </p>
+
+        </div>
+
+    </div>
+
+                <% order.items.forEach(item => { %>
+
+                    <% if (item.product) { %>
+
+                        <img
+                            src="<%= item.product.image.url %>"
+                            class="img-fluid"
+                            style="height:100px;"
+                        >
+
+                        <p>
+                            <%= item.product.title %>
+                            × <%= item.quantity %>
+                        </p>
+
+                    <% } else { %>
+
+                        <p>Product deleted</p>
+                        <p>Quantity: <%= item.quantity %></p>
+
+                    <% } %>
+
+                <% }) %>
+
+
+    <div class="card mt-4">
+
+        <div class="card-body">
+
+            <h4>
+                Delivery Address
+            </h4>
+
+            <p>
+                <%= order.address.name %>
+            </p>
+
+            <p>
+                <%= order.address.phone %>
+            </p>
+
+            <p>
+                <%= order.address.address %>
+            </p>
+
+            <p>
+                <%= order.address.city %>,
+                <%= order.address.state %>
+                -
+                <%= order.address.pincode %>
+            </p>
+
+            <hr>
+
+            <div class="d-flex justify-content-between">
+
+                <strong>
+                    Total Amount
+                </strong>
+
+                <strong>
+                    ₹<%= order.totalAmount %>
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

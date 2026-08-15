@@ -1,0 +1,114 @@
+<!-- ///////   upper section   /////// -->
+
+
+<section class="upper-nav container-fluid">
+    <div><i class="fa-regular fa-truck"></i> Free Delivery on orders over ₹999</div>
+
+    <div class="policy">
+        <div class="policy1"><i class="fa-regular fa-circle-check"></i>7 Days Easy Returns</div>
+        <div class="policy1"><i class="fa-regular fa-circle-check"></i>1 Year Waranty</div>
+        <div class="policy1"><i class="fa-regular fa-credit-card"></i>100% Secure Payments</div>
+    </div>
+
+    <div class="help-center">
+        <div class="help-center1"><i class="fa-solid fa-box-open"></i>Track Order</div>
+        <div class="help-center1"><i class="fa-solid fa-headset"></i>Help Ceter</div>
+        <div class="help-center1"><i class="fa-solid fa-location-dot"></i>Location</div>
+    </div>
+</section>
+
+
+<!-- //////    middle  section   /////// -->
+
+
+<section class="middle-nav container-fluid">
+    <div class="logo"><img src="/images/logo.png" alt="logo"> </div>
+
+    <div>
+        <form action="/search" method="GET" class="query">
+            <i class="fa-brands fa-sistrix"></i>
+            <input type="text" name="q" placeholder="Search Products By Category" class="input">
+            <button type="submit" class="search-btn btn btn-primary">Search</button>
+        </form>
+    </div>
+
+    <div class="user-info">
+        <div class="account">
+
+            <% if(currUser) {%>
+            <div class="logOut-icon">
+            <i class="fa-solid fa-user"></i>
+            <div><a href="/logout" class="nav-link logOut">Log Out</a>
+            <p class="myAccount">My Account</p>
+            </div>
+            </div>
+            <% } %>
+
+            <%  if(!currUser){ %>
+            <div class="login-signUp-icon">
+            <i class="fa-solid fa-user"></i>
+            <div class="lsa">
+            <div class="login-signUp">
+            <div class="login"><a href="/login" class="nav-link">Log In</a></div>/
+            <div class="signUp"> <a href="/signup" class="nav-link">Sign Up</a></div> 
+            </div>
+            <p class="myAccount">My Account</p>
+            </div>
+            </div>
+            <% } %>
+        </div>
+
+        <div class="wishlist-cart">
+        <a href="/wishlist" class="nav-link">
+        <div class="wishlist">
+                <i class="fa-solid fa-heart"></i> Wishlist<span class="badge"><%=wishlistCount%></span>
+        </div>
+        </a>
+        
+
+        <a href="/cart" class="nav-link">
+        <div class="cart">
+               <i class="fa-solid fa-cart-shopping"></i> My Cart<span class="badge"><%=cartCount%></span>
+        </div>
+        </a>
+        </div>
+        
+    </div>
+</section>
+
+
+<!-- ///////     lower  section    ////// -->
+
+
+<section class="lower-nav container-fluid">
+
+<div class="allCategory" id="categoryBtn">
+    <i class="fa-solid fa-bars"></i>
+    <p class="category-text">All Categories</p>
+</div>
+
+<div class="category-menu" id="categoryMenu">
+    <a href="/mobiles">Mobiles</a>
+    <a href="/laptops">Laptops</a>
+    <a href="/tvs">TVs</a>
+    <a href="/headphones">Headphones</a>
+    <a href="/speakers">Speakers</a>
+    <a href="/watches">Watches</a>
+</div>
+
+<div class="items">
+    <a href="/listings" class="nav-link nav-item1">Home</a>
+    <a href="/mobiles" class="nav-link nav-item2">Mobiles</a>
+    <a href="/laptops" class="nav-link nav-item3">Laptops</a>
+    <a href="/tvs" class="nav-link nav-item4">TVs</a>
+    <a href="/headphones" class="nav-link nav-item5">Headphones</a>
+    <a href="/speakers" class="nav-link nav-item6">Speakers</a>
+    <a href="/watches" class="nav-link nav-item7">Watches</a> 
+    <a href="/products" class="nav-link nav-item8">Products</a>
+    <a href="/orders" class="nav-link nav-item9">Orders</a> 
+    <a href="/listings/new" class="nav-link nav-item10">Become A Seller</a> 
+    <a href="/admin/orders" class="nav-link nav-item11">Admin</a>
+</div>
+
+</section>
+

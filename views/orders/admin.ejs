@@ -1,0 +1,115 @@
+<% layout("layouts/boilerplate") -%>
+
+<div class="container mt-3">
+
+    <h2 class="mb-4">
+        Manage Orders
+    </h2>
+
+    <% orders.forEach(order => { %>
+
+        <div class="card mb-3">
+
+            <div class="card-body">
+
+                <h5>
+                    Order ID:
+                    <%= order._id %>
+                </h5>
+
+                <p>
+                    Customer:
+                    <%= order.user.username %>
+                </p>
+
+                <p>
+                    Total:
+                    ₹<%= order.totalAmount %>
+                </p>
+
+                <p>
+                    Current Status:
+                    <strong>
+                        <%= order.status %>
+                    </strong>
+                </p>
+
+                <hr>
+
+                <% order.items.forEach(item => { %>
+
+                    <p>
+                        <% if (item.product) { %>
+
+                            <%= item.product.title %>
+
+                        <% } else { %>
+
+                            Product deleted
+
+                        <% } %>
+
+                        ×
+                        <%= item.quantity %>
+                        —
+                        ₹<%= item.price * item.quantity %>
+                    </p>
+
+                <% }) %>
+
+
+                <!-- STATUS UPDATE -->
+
+                <form
+                    action="/orders/<%= order._id %>/status"
+                    method="POST"
+                >
+
+                    <select
+                        name="status"
+                        class="form-select"
+                    >
+
+                        <option value="Pending"
+                            <%= order.status === "Pending" ? "selected" : "" %>>
+                            Pending
+                        </option>
+
+                        <option value="Confirmed"
+                            <%= order.status === "Confirmed" ? "selected" : "" %>>
+                            Confirmed
+                        </option>
+
+                        <option value="Shipped"
+                            <%= order.status === "Shipped" ? "selected" : "" %>>
+                            Shipped
+                        </option>
+
+                        <option value="Delivered"
+                            <%= order.status === "Delivered" ? "selected" : "" %>>
+                            Delivered
+                        </option>
+
+                        <option value="Cancelled"
+                            <%= order.status === "Cancelled" ? "selected" : "" %>>
+                            Cancelled
+                        </option>
+
+                    </select>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary mt-2"
+                    >
+                        Update Status
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    <% }) %>
+
+</div>
